@@ -1,0 +1,3 @@
+interface:
+  display_name: "App Launch Readiness"
+  short_description: "Audit and prepare evidence-based app launches"

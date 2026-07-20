@@ -1,0 +1,7 @@
+interface:
+  display_name: "App Security Auditor"
+  short_description: "Audit authorization, abuse, secrets, and cloud cost risks"
+  default_prompt: "Use $app-security-auditor to audit this app for exploitable security and cost-abuse paths. Report evidence before proposing changes."
+
+policy:
+  allow_implicit_invocation: true

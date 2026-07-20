@@ -1,0 +1,12 @@
+interface:
+  display_name: "Photo to Blender Reference"
+  short_description: "Turn a photo into a Blender reference scene"
+  default_prompt: "Use $photo-to-blender-reference to analyze this uploaded photo and create a Blender reference scene."
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "blender"
+      description: "Blender MCP server for scene inspection, Python execution, and viewport screenshots"
+    - type: "mcp"
+      value: "blender_rfingadam"
+      description: "RFingAdam Blender MCP server for save helpers and extended Blender asset operations"

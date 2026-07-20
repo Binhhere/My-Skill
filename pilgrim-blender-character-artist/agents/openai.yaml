@@ -1,0 +1,12 @@
+interface:
+  display_name: "Pilgrim Blender Character Artist"
+  short_description: "Pilgrim chibi assets from references"
+  default_prompt: "Use $pilgrim-blender-character-artist to analyze this reference and create or plan a Pilgrim chibi Blender asset pass."
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "blender"
+      description: "Blender MCP server for scene inspection, staged Python edits, and viewport screenshots"
+    - type: "mcp"
+      value: "blender_rfingadam"
+      description: "RFingAdam Blender MCP server for safe saves, screenshots, and extended Blender asset operations"

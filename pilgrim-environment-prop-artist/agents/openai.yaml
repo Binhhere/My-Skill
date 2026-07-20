@@ -1,0 +1,4 @@
+interface:
+  display_name: "Pilgrim Environment & Prop Artist"
+  short_description: "Pilgrim scenes, camp, and prop workflow"
+  default_prompt: "Use $pilgrim-environment-prop-artist to design a Pilgrim journey scene, camp state, or Blender prop pass."

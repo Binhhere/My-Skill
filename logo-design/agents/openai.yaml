@@ -1,0 +1,4 @@
+interface:
+  display_name: "Logo Design"
+  short_description: "Research, design, refine, test, and deliver logo systems"
+  default_prompt: "Use the logo-design workflow: establish audience and design criteria, develop distinct concept directions, choose the right logo architecture and typography, refine the selected vector direction, test it across real contexts and sizes, and deliver only the variants the project requires."
