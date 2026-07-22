@@ -1,0 +1,4 @@
+interface:
+  display_name: "Frontend UI and UX Design"
+  short_description: "Device-aware UX and web art direction"
+  default_prompt: "Use $frontend-ui-and-ux-design to classify the target device, then design, review, or improve this interface with the relevant UX and web art-direction guidance."

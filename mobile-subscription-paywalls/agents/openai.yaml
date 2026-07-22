@@ -1,0 +1,7 @@
+interface:
+  display_name: "Mobile Subscription Paywalls"
+  short_description: "Design trustworthy mobile subscription paywalls"
+  default_prompt: "Use $mobile-subscription-paywalls to design or critique a mobile paywall and its subscription journey."
+
+policy:
+  allow_implicit_invocation: true

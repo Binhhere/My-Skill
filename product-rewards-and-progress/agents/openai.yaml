@@ -1,0 +1,4 @@
+interface:
+  display_name: "Product Rewards and Progress"
+  short_description: "Design ethical, outcome-driven gamification systems"
+  default_prompt: "Use $product-rewards-and-progress to design or audit this gamification system around meaningful user outcomes."

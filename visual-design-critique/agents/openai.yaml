@@ -1,4 +1,0 @@
-interface:
-  display_name: "Visual Design Critique"
-  short_description: "Critique static layouts, attention, concepts, and color"
-  default_prompt: "Use $visual-design-critique to assess this design against its brief and propose a stronger direction."

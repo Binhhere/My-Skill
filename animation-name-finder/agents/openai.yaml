@@ -1,0 +1,4 @@
+interface:
+  display_name: "Animation Name Finder"
+  short_description: "Name web motion effects precisely"
+  default_prompt: "Use $animation-name-finder to name this animation or interaction effect."

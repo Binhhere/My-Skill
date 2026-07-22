@@ -1,0 +1,4 @@
+interface:
+  display_name: "Brand Building"
+  short_description: "Build a clear brand strategy and expression system"
+  default_prompt: "Use $brand-building to create a practical brand foundation, positioning, messaging, and identity direction."

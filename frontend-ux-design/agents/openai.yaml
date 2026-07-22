@@ -1,4 +1,0 @@
-interface:
-  display_name: "Frontend UX Design"
-  short_description: "Shared, desktop, and handheld UI/UX design guidance"
-  default_prompt: "Use $frontend-ux-design to classify the target device, then design, review, or improve this interface with the relevant common, desktop, or handheld guidance."

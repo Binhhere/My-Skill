@@ -1,4 +1,0 @@
-interface:
-  display_name: "YAGNI - Simplest Working Solution"
-  short_description: "Choose the simplest safe solution"
-  default_prompt: "Apply YAGNI: identify the current requirement, implement the simplest safe solution that works, avoid speculative complexity, and verify the result appropriately."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Frontend Package Chooser"
+  short_description: "Choose focused frontend dependencies"
+  default_prompt: "Use $frontend-package-chooser to choose the right library for this frontend capability."

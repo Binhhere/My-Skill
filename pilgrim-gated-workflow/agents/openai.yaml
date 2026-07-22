@@ -1,4 +1,0 @@
-interface:
-  display_name: "Pilgrim Gated Workflow"
-  short_description: "Lightweight Pilgrim planning and ship gates"
-  default_prompt: "Use $pilgrim-gated-workflow to shape this Pilgrim task into a scoped plan, role routing, and verification gate."

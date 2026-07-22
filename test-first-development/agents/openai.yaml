@@ -1,0 +1,4 @@
+interface:
+  display_name: "Test First Development"
+  short_description: "Build changes one behavior at a time with tests first"
+  default_prompt: "Use $test-first-development to implement this behavior test-first."
