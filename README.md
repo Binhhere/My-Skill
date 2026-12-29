@@ -1,6 +1,10 @@
-# My-Skill
+# Personal AI Skill Library
 
-Personal Codex skills for this PC. Each active folder contains a `SKILL.md`; Codex discovers it automatically. `source.md` records only the source links supplied in this chat and the next upstream-review date.
+**Reusable workflows for design, engineering and product development.**
+
+A curated collection of Codex skills organized by the job they perform. Each active skill has a SKILL.md entry point; choose the closest workflow rather than loading the entire library.
+
+[Frontend design](frontend-ui-and-ux-design/) · [Engineering review](code-map-and-change-review/) · [Product planning](feature-planning-docs/)
 
 ## Main skill groups
 
