@@ -1,0 +1,4 @@
+interface:
+  display_name: "YAGNI"
+  short_description: "Choose the simplest safe solution"
+  default_prompt: "Use $yagni to identify the current requirement, implement the simplest safe solution that works, avoid speculative complexity, and verify the result appropriately."

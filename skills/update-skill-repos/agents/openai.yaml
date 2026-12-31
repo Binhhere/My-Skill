@@ -1,0 +1,4 @@
+interface:
+  display_name: "Update Skill Repositories"
+  short_description: "Check and safely update managed skill repositories"
+  default_prompt: "Use $update-skill-repos to check and update all managed skill repositories."

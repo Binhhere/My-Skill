@@ -1,0 +1,20 @@
+# Exclude environment, caches, generated binaries and editor files.
+.env
+.env.*
+!.env.example
+**/__pycache__/
+*.pyc
+*.log
+*.tmp
+*.mp4
+*.mov
+*.wav
+*.mp3
+*.exe
+*.zip
+.DS_Store
+Thumbs.db
+
+# Historical duplicate skill revisions remain local.
+**/SKILL_ARCHIVE_*.md
+

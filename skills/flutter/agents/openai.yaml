@@ -1,0 +1,4 @@
+interface:
+  display_name: "Flutter UI Motion"
+  short_description: "Build Flutter transitions and motion"
+  default_prompt: "Use $flutter to add, review, or choose Flutter UI transitions and Material motion."
