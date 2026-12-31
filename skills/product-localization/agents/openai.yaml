@@ -1,0 +1,4 @@
+interface:
+  display_name: "Product Localization"
+  short_description: "Add and verify a complete product language"
+  default_prompt: "Use $product-localization to audit and localize a product across all relevant surfaces."

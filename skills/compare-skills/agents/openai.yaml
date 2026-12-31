@@ -1,0 +1,4 @@
+interface:
+  display_name: "Compare Skills"
+  short_description: "Run independent skill approaches and compare results"
+  default_prompt: "Use $compare-skills to produce independent versions with relevant skills and compare them."

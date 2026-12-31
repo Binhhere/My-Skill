@@ -1,4 +1,0 @@
-interface:
-  display_name: Code Map and Change Review
-  short_description: Map code dependencies and review changed code.
-  default_prompt: Use $code-map-and-change-review to map this codebase or review changed code with dependency impact.

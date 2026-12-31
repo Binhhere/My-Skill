@@ -1,0 +1,23 @@
+{
+  "skill_link_root": "%USERPROFILE%/.codex/skills",
+  "catalog_path": "%USERPROFILE%/.codex/repos/catalog.json",
+  "managed_links_path": "%USERPROFILE%/.codex/repos/managed-links.json",
+  "repositories": [
+    {
+      "id": "my-skills",
+      "kind": "local",
+      "path": "%USERPROFILE%/.codex/repos/local/my-skills",
+      "url": null,
+      "topics": [
+        "personal"
+      ],
+      "skill_roots": [
+        "skills"
+      ],
+      "exclude_segments": [
+        ".git",
+        ".system"
+      ]
+    }
+  ]
+}

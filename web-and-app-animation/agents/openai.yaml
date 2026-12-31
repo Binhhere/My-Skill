@@ -1,4 +1,0 @@
-interface:
-  display_name: "Web and App Animation"
-  short_description: "Build, audit, and review UI motion"
-  default_prompt: "Use $web-and-app-animation to build, audit, review, or plan this interface motion."

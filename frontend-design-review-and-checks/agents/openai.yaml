@@ -1,4 +1,0 @@
-interface:
-  display_name: Frontend Design Review and Checks
-  short_description: Direction, critique, and evidence for high-stakes UI work.
-  default_prompt: Use $frontend-design-review-and-checks to shape, document, audit, critique, or polish this interface.
