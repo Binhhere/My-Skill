@@ -1,13 +1,13 @@
 ---
-name: vibe-code-infra-security
-description: "An in-depth practical guide to application security, databases, and serverless cloud infrastructure for vibe-coded applications. Synthesized from 776 videos by Arjay McCandless and 260 videos by The Lazy Developer. Covers 20 mandatory pre-launch security checks; the database N+1 trap and safe schema migration; four-layer bot protection and honeypots; free-trial fraud and client clock tampering prevention; AWS serverless cloud architecture (Lambda, SQS, DynamoDB, S3 Glacier cold storage at 99 cents per TB); infrastructure for 500,000 users at $12 per month; zombie process cleanup and memory leak mitigation."
+name: coding-infra-security
+description: "An in-depth practical guide to application security, databases, and serverless cloud infrastructure for AI-assisted applications. Synthesized from 776 videos by Arjay McCandless and 260 videos by The Lazy Developer. Covers 20 mandatory pre-launch security checks; the database N+1 trap and safe schema migration; four-layer bot protection and honeypots; free-trial fraud and client clock tampering prevention; AWS serverless cloud architecture (Lambda, SQS, DynamoDB, S3 Glacier cold storage at 99 cents per TB); infrastructure for 500,000 users at $12 per month; zombie process cleanup and memory leak mitigation."
 metadata:
   version: "1.0.0"
 ---
 
-# 🛡️ VIBE CODE INFRA & SECURITY: SECURITY AND CLOUD INFRASTRUCTURE FOR SOLO DEVELOPERS (v1.0)
+# 🛡️ CODING INFRASTRUCTURE & SECURITY: SECURITY AND CLOUD INFRASTRUCTURE FOR SOLO DEVELOPERS (v1.0)
 
-An expert Antigravity skill that activates automatically when users type `/vibe-code-infra-security` (or `/vibe-infra`, `/vibe-security`, `/vibe-cloud`), or request an API security audit, PostgreSQL/Supabase database design, bot or free-trial fraud protection, AWS cloud cost optimization, or high-load system scaling.
+An expert Antigravity skill that activates automatically when users type `/coding-infra-security` (or `/coding-infra`, `/coding-security`, `/coding-cloud`), or request an API security audit, PostgreSQL/Supabase database design, bot or free-trial fraud protection, AWS cloud cost optimization, or high-load system scaling.
 
 > [!IMPORTANT]
 > This guide is a curated synthesis of **more than 1,000 in-depth videos on software architecture and cybersecurity** by **Arjay McCandless (776 videos, 193k words)** and **The Lazy Developer (260 videos, 106k words)**. It is a defense-in-depth technical guide to help solo founders protect applications against outages, compromise, and runaway cloud bills.
@@ -16,7 +16,7 @@ An expert Antigravity skill that activates automatically when users type `/vibe-
 
 ## 🔒 PART 1: 20 MANDATORY PRE-LAUNCH SECURITY CHECKS
 
-Many vibe coders generate code with AI without understanding critical security vulnerabilities. Carefully review these 20 requirements before deploying code to production:
+Many AI-assisted developers generate code with AI without understanding critical security vulnerabilities. Carefully review these 20 requirements before deploying code to production:
 
 | No. | Security vulnerability or pitfall | Exploitation mechanism | Remediation and sample code |
 |:---:|:---|:---|:---|
@@ -26,7 +26,7 @@ Many vibe coders generate code with AI without understanding critical security v
 | **4** | **Missing Stripe/Clerk webhook verification** | A malicious actor sends a fraudulent POST request to `/api/webhook/stripe` with a forged `checkout.session.completed` payload. | Verify the digital signature with `stripe.webhooks.constructEvent(body, sig, endpointSecret)` before granting Pro access. |
 | **5** | **Overly permissive CORS (`Access-Control-Allow-Origin: *`)** | A malicious website sends requests from a user's browser to execute unauthorized actions. | Allow only the application's official domain: `origin: ['https://yourdomain.com']`. |
 | **6** | **Missing rate limiting on login/password-reset routes** | Automated brute-force attempts try millions of passwords and can overwhelm the server. | Use `@upstash/ratelimit` with Redis: allow a maximum of five attempts per minute per IP address. |
-| **7** | **SQL injection through raw queries** | A vibe coder uses a template string to concatenate SQL: `SELECT * FROM users WHERE email = '${email}'`. | Require parameterized queries or an ORM (Prisma/Drizzle/Kysely): ``sql`SELECT * FROM users WHERE email = ${email}` ``. |
+| **7** | **SQL injection through raw queries** | An AI-assisted developer uses a template string to concatenate SQL: `SELECT * FROM users WHERE email = '${email}'`. | Require parameterized queries or an ORM (Prisma/Drizzle/Kysely): ``sql`SELECT * FROM users WHERE email = ${email}` ``. |
 | **8** | **Leaking a `.env` file to public GitHub** | Forgetting to include `.env.local` in `.gitignore` can expose API keys to GitHub scanning bots within 15 seconds. | Install a secret scanner such as `TruffleHog` or `git-secrets` in a pre-commit hook. |
 | **9** | **Storing plaintext passwords** | A database breach exposes every user's password. | Always hash passwords with a secure algorithm: `bcrypt` (salt rounds $\ge 12$) or `Argon2id`. |
 | **10** | **Missing upload size validation (DoS)** | An attacker uploads a ZIP bomb or a 10GB video to exhaust server memory. | Check `Content-Length` and file extensions at the Cloudflare/edge layer before the file reaches the server (for example, a 5MB maximum for images). |
@@ -45,7 +45,7 @@ Many vibe coders generate code with AI without understanding critical security v
 
 ## 💾 PART 2: DATABASE PITFALLS AND SAFE SCHEMA MANAGEMENT (THE LAZY DEVELOPER)
 
-**The Lazy Developer (260 videos)** emphasizes that N+1 queries and missing database indexes are the leading cause of vibe-coded applications failing even with only 100 simultaneous users.
+**The Lazy Developer (260 videos)** emphasizes that N+1 queries and missing database indexes are the leading cause of AI-assisted applications failing even with only 100 simultaneous users.
 
 ```mermaid
 flowchart LR
@@ -201,7 +201,7 @@ In his popular video with over a million views (*"How many users can a $12 serve
 Synthesized from recent practical videos by **The Lazy Developer** and **Arjay McCandless**.
 
 ### 1. Check for exposed Supabase secrets (`SB_SECRET`) using Chrome DevTools (The Lazy Developer, #7710318326320221462)
-- **Common vulnerability:** Vibe coders confuse `NEXT_PUBLIC_SUPABASE_ANON_KEY` (a public key intended for use in the browser) with `SUPABASE_SERVICE_ROLE_KEY` / `secret_key` (a fully privileged key that bypasses RLS rules). Careless AI-generated imports can cause Next.js to bundle a secret key into client-side JavaScript.
+- **Common vulnerability:** AI-assisted developers confuse `NEXT_PUBLIC_SUPABASE_ANON_KEY` (a public key intended for use in the browser) with `SUPABASE_SERVICE_ROLE_KEY` / `secret_key` (a fully privileged key that bypasses RLS rules). Careless AI-generated imports can cause Next.js to bundle a secret key into client-side JavaScript.
 - **Three-step check in 30 seconds:**
   1. Open your production app in Chrome and press `F12` (or `Cmd + Option + F` on macOS) to open global search across loaded scripts.
   2. Search for `supabase_secret`, `service_role`, or `sb_`.
@@ -211,7 +211,7 @@ Synthesized from recent practical videos by **The Lazy Developer** and **Arjay M
   - Move every call using `service_role` into Server Actions or Route Handlers (`export const dynamic = 'force-dynamic'`).
 
 ### 2. Automate log monitoring using MCP and Grafana Labs instead of manual copying (The Lazy Developer, #7707623879669255457)
-- **Critical problem:** Vibe coders wait until users report an issue before opening the terminal and copying logs into AI chat. When an application fails silently or a database leak occurs at midnight, they have no visibility.
+- **Critical problem:** AI-assisted developers wait until users report an issue before opening the terminal and copying logs into AI chat. When an application fails silently or a database leak occurs at midnight, they have no visibility.
 - **Agentic log drain monitoring system:**
   - Configure a **log drain** from Vercel/Fly.io/Supabase to send logs directly via webhook to a **Grafana Labs (Free Tier)** account.
   - Connect the **Grafana MCP Server** directly to Claude Code or Cursor.

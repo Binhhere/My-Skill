@@ -1,23 +1,23 @@
 ---
-name: around-vibe-code
-description: "A comprehensive guide to product strategy, growth, and revenue around vibe coding (pre-code and post-launch). Synthesized from 1,439 videos by Chris Raroque, Yates, Millee.md, The Lazy Developer, and Arjay McCandless. Covers idea validation with waitlists, Build for Yourself First, Chris Raroque's ten costly mistakes, flipped onboarding (+40% lift), comprehensive app launch checklists, the top 20 conversion killers, 20 criteria for Google AI Overview visibility, pricing and Clerk/Stripe integration, global localization across five markets, a $600/month AI solo-founder operations stack, and retention email funnels."
+name: around-coding
+description: "A comprehensive guide to product strategy, growth, and revenue around AI-assisted coding (pre-code and post-launch). Synthesized from 1,439 videos by Chris Raroque, Yates, Millee.md, The Lazy Developer, and Arjay McCandless. Covers idea validation with waitlists, Build for Yourself First, Chris Raroque's ten costly mistakes, flipped onboarding (+40% lift), comprehensive app launch checklists, the top 20 conversion killers, 20 criteria for Google AI Overview visibility, pricing and Clerk/Stripe integration, global localization across five markets, a $600/month AI solo-founder operations stack, and retention email funnels."
 metadata:
   version: "5.0.0"
 ---
 
-# 🚀 AROUND VIBE CODE: PRODUCT STRATEGY, GROWTH & REVENUE (v5.0)
+# 🚀 AROUND CODING: PRODUCT STRATEGY, GROWTH & REVENUE (v5.0)
 
-A core Antigravity skill that activates when the user enters `/around-vibe-code` (or `/around-vibe`, `/vibe-business`) or requests advice on product ideas, market validation through waitlists, onboarding funnels, conversion rate optimization (CRO), SEO for AI Overviews, pricing, or user retention.
+A core Antigravity skill that activates when the user enters `/around-coding` (or `/coding-business`) or requests advice on product ideas, market validation through waitlists, onboarding funnels, conversion rate optimization (CRO), SEO for AI Overviews, pricing, or user retention.
 
 > [!IMPORTANT]
-> This guide was synthesized and cross-checked against **1,438 fully transcribed videos (380,955 words)**. Version 5.0 focuses entirely on **business strategy, growth, and solo-founder operations**, separate from UI/UX development (see `/vibe-code-during`) and cloud infrastructure security (see `/vibe-code-infra-security`).
+> This guide was synthesized and cross-checked against **1,438 fully transcribed videos (380,955 words)**. Version 5.0 focuses entirely on **business strategy, growth, and solo-founder operations**, separate from UI/UX development (see `/during-coding`) and cloud infrastructure security (see `/coding-infra-security`).
 
 ---
 
 ## 🎯 PART 1: PRE-DEVELOPMENT STRATEGY & THE "BUILD FOR YOURSELF FIRST" MINDSET
 *(Derived from 134 videos on app development by Chris Raroque)*
 
-The source guide argues that 95% of vibe-coded apps fail in their first month because their creators rush into Cursor or Claude Code before identifying who will pay for the product.
+The source guide argues that 95% of AI-assisted apps fail in their first month because their creators rush into Cursor or Claude Code before identifying who will pay for the product.
 
 ```mermaid
 flowchart LR
@@ -27,7 +27,7 @@ flowchart LR
     D --> E["3. Publish 3 TikTok/Reels Videos Addressing the Pain Point"]
     E --> F{"100+ Email Signups?"}
     F -->|Not Yet| G["Change the Approach or Stop the Project"]
-    F -->|Yes| H["START VIBE CODING THE MVP"]
+    F -->|Yes| H["START CODING THE MVP"]
 ```
 
 ### Three essential pre-development lessons
@@ -98,7 +98,7 @@ Flipped onboarding:
 
 ### 1. Solo-developer pricing model selection matrix
 - **Free trial with a credit card:** Suitable for B2B products and serious users, with reported paid-conversion rates of 40–60%.
-- **Freemium (basic features free forever):** Suitable for viral B2C apps, but underlying API costs must be tightly controlled (see `/vibe-code-infra-security`).
+- **Freemium (basic features free forever):** Suitable for viral B2C apps, but underlying API costs must be tightly controlled (see `/coding-infra-security`).
 - **Lifetime deal (LTD):** A powerful way for a solo founder to raise early capital in the first 30 days ($5,000–$10,000 in seed funding).
 
 ### 2. A modern payment stack: Clerk Billing + Stripe Connect
@@ -174,7 +174,7 @@ According to the source guide, over 80% of users forget an app after day one wit
 Derived from practical business lessons from **The Lazy Developer**.
 
 ### 1. "Data is the Moat" (The Lazy Dev — #7708741093239704865)
-- **The harsh reality of vibe coding:** Competitors can use AI to reproduce an app's feature set, from iOS, Android, and Next.js to Chrome extensions and MCP servers, over a weekend. A feature list alone is no longer a durable competitive advantage.
+- **The harsh reality of AI-assisted coding:** Competitors can use AI to reproduce an app's feature set, from iOS, Android, and Next.js to Chrome extensions and MCP servers, over a weekend. A feature list alone is no longer a durable competitive advantage.
 - **A moat that cannot simply be cloned:** The **USER DATA** customers have entrusted to the app.
   - This is analogous to the friction of moving from iPhone to Android when photos, messages, and notes are stored in iCloud.
   - **Design implication:** Make it easy for users to bring in data (bookmarks, videos, notes, documents), then automatically enrich and categorize it over time. Once a user has accumulated 500 articles or 1,000 resources, switching to a competing app becomes considerably more costly.

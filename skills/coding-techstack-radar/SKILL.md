@@ -1,13 +1,13 @@
 ---
-name: vibe-code-techstack-radar
+name: coding-techstack-radar
 description: "Technology Radar, Essential Libraries & Legal Checks for Solo Developers. Synthesized from 1,439 videos by Chris Raroque, Millee.md, Arjay McCandless, The Lazy Developer, and Yates. Covers: a tech stack selection matrix (React vs. native SwiftUI vs. Flutter/React Native, Bun vs. Node.js), a Backend-as-a-Service comparison (Firebase vs. Supabase vs. Convex, including the 74-million-Firestore-reads trap), the essential SDKs to install on day one (PostHog, Sentry, Resend, Clerk), a Python masterclass (dunder magic methods such as __getitem__, data pipelines), and 20 legal checks to avoid app removal (Apple's account deletion requirement 5.1.1(v), GDPR, AI disclaimers, and slopsquatting)."
 metadata:
   version: "1.0.0"
 ---
 
-# 🧭 VIBE CODE TECH STACK RADAR & LEGAL SHIELD (v1.0)
+# 🧭 CODING TECHSTACK RADAR & LEGAL SHIELD (v1.0)
 
-An Antigravity expert skill that activates automatically when the user types `/vibe-code-techstack-radar` (or `/vibe-radar`, `/vibe-techstack`, `/vibe-legal`) or requests advice on technology selection, framework or BaaS comparisons, configuring essential SDKs for a one-person startup, learning advanced programming techniques, or checking legal requirements before submitting an app to the App Store or Google Play.
+An Antigravity expert skill that activates automatically when the user types `/coding-techstack-radar` (or `/coding-radar`, `/coding-techstack`, `/coding-legal`) or requests advice on technology selection, framework or BaaS comparisons, configuring essential SDKs for a one-person startup, learning advanced programming techniques, or checking legal requirements before submitting an app to the App Store or Google Play.
 
 > [!IMPORTANT]
 > This entire handbook distills **Chris Raroque's hands-on experience (134 videos)** on costly mistakes in stack selection, **Millee.md's guidance (92 videos)** on 20 App Store legal standards, and **Arjay McCandless's work (776 videos)** on software engineering best practices. It is a compass to help solo developers choose the right technology from day one.

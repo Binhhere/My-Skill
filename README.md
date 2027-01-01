@@ -2,14 +2,14 @@
 
 A personal collection of reusable AI-assisted software-development workflows, created and curated by Tran Khanh Binh (Binhhere). It documents how I turn product requirements into implementation plans, review quality and security, choose tools, and guide product delivery. These materials are practical working guides rather than claims of mastery of every technology.
 
-## Vibe Coding toolkit
+## Coding toolkit
 
 | Skill | Purpose |
 | --- | --- |
-| [Around Vibe Code](skills/around-vibe-code/SKILL.md) | Product planning, launch, growth, and commercial considerations. |
-| [Vibe Code During](skills/vibe-code-during/SKILL.md) | Implementation workflow, interface development, code quality, testing and review. |
-| [Vibe Code Infra Security](skills/vibe-code-infra-security/SKILL.md) | Infrastructure, database, access control, cloud security and operational checks. |
-| [Vibe Code Techstack Radar](skills/vibe-code-techstack-radar/SKILL.md) | Technology and dependency selection, trade-offs, and legal or licensing checks. |
+| [Around Coding](skills/around-coding/SKILL.md) | Product planning, launch, growth, and commercial considerations. |
+| [During Coding](skills/during-coding/SKILL.md) | Implementation workflow, interface development, code quality, testing and review. |
+| [Coding Infrastructure & Security](skills/coding-infra-security/SKILL.md) | Infrastructure, database, access control, cloud security and operational checks. |
+| [Coding Techstack Radar](skills/coding-techstack-radar/SKILL.md) | Technology and dependency selection, trade-offs, and legal or licensing checks. |
 
 ## Other personal skills
 

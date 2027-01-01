@@ -1,16 +1,16 @@
 ---
-name: vibe-code-during
-description: "A comprehensive practical engineering handbook for Vibe Coding (Frontend, Coding Agents & UI/UX Craft) using Cursor, Claude Code, Windsurf, Lovable, and v0. Synthesized from 1,439 videos by Chris Raroque, The Lazy Developer, Yates, Millee.md, and Arjay McCandless. Covers: six recurring AI coding patterns, prompting and Context Rot prevention, 20 AI Slop UI pitfalls to eliminate, 20 high-polish UX micro-features, 20 Claude Code animation styles, 20 prohibited AI writing patterns, and a Master Launch Audit Prompt."
+name: during-coding
+description: "A comprehensive practical engineering handbook for AI-assisted coding (Frontend, Coding Agents & UI/UX Craft) using Cursor, Claude Code, Windsurf, Lovable, and v0. Synthesized from 1,439 videos by Chris Raroque, The Lazy Developer, Yates, Millee.md, and Arjay McCandless. Covers: six recurring AI coding patterns, prompting and Context Rot prevention, 20 AI Slop UI pitfalls to eliminate, 20 high-polish UX micro-features, 20 Claude Code animation styles, 20 prohibited AI writing patterns, and a Master Launch Audit Prompt."
 metadata:
   version: "5.0.0"
 ---
 
-# 🎨 VIBE CODE DURING: PROGRAMMING, CODING AGENTS & UI/UX CRAFT (v5.0)
+# 🎨 DURING CODING: PROGRAMMING, CODING AGENTS & UI/UX CRAFT (v5.0)
 
-A core Antigravity skill, automatically activated when the user enters `/vibe-code-during` (or `/vibe-code`, `/vibe code during`) or requests coding, interface optimization, AI Slop removal, motion design, or quality auditing of AI-generated product interfaces (Cursor, Claude Code, Windsurf, Lovable, and v0).
+A core Antigravity skill, automatically activated when the user enters `/during-coding` (or `/coding`, `/coding during`) or requests coding, interface optimization, AI Slop removal, motion design, or quality auditing of AI-generated product interfaces (Cursor, Claude Code, Windsurf, Lovable, and v0).
 
 > [!IMPORTANT]
-> This handbook synthesizes, visually decodes, and cross-analyzes **1,438 fully transcribed videos (380,955 words)** by five specialists: **Chris Raroque, The Lazy Developer, Yates, Millee.md, and Arjay McCandless**. Version 5.0 focuses exclusively on **programming techniques, coding agent management, and UI/UX refinement**, entirely separate from backend infrastructure and security (see `/vibe-code-infra-security`) and business strategy (see `/around-vibe-code`).
+> This handbook synthesizes, visually decodes, and cross-analyzes **1,438 fully transcribed videos (380,955 words)** by five specialists: **Chris Raroque, The Lazy Developer, Yates, Millee.md, and Arjay McCandless**. Version 5.0 focuses exclusively on **programming techniques, coding agent management, and UI/UX refinement**, entirely separate from backend infrastructure and security (see `/coding-infra-security`) and business strategy (see `/around-coding`).
 
 ---
 
@@ -40,7 +40,7 @@ flowchart TD
 
 ## 🤖 PART 2: CODING AGENT MANAGEMENT AND CONTEXT ROT PREVENTION (THE LAZY DEV)
 
-**The Lazy Developer (260 videos)** concludes that 90% of the incidents in which working Vibe Coding projects suddenly break originate from **Context Rot** (stale context or token overload).
+**The Lazy Developer (260 videos)** concludes that 90% of the incidents in which working AI-assisted coding projects suddenly break originate from **Context Rot** (stale context or token overload).
 
 ### 1. The Golden Rule of Three-Layer Context Management
 1. **Layer 1: An anchor rules file (`.cursorrules` or `CLAUDE.md`)**:
@@ -60,7 +60,7 @@ flowchart TD
 ## 🚫 PART 3: 20 INTERFACE "AI SLOP" PITFALLS TO ELIMINATE
 *(Compiled from 177 design critique videos by Yates & Millee.md)*
 
-When users or investors open a vibe-coded website, they detect signs of "AI Slop" within the first **three seconds** through these 20 details:
+When users or investors open a AI-assisted website, they detect signs of "AI Slop" within the first **three seconds** through these 20 details:
 
 | No. | Common AI Slop Indicator | Why It Makes the App Look Cheap | Professional Design Alternative |
 |:---:|:---|:---|:---|
@@ -89,7 +89,7 @@ When users or investors open a vibe-coded website, they detect signs of "AI Slop
 
 ## 💎 PART 4: 20 UX MICRO-FEATURES FOR A PREMIUM SOFTWARE EXPERIENCE
 
-These 20 small details can immediately transform your application from amateur vibe-coded software into professional commercial software:
+These 20 small details can immediately transform your application from amateur AI-assisted software into professional commercial software:
 
 ```
 [1. Skeleton Loader]     ──> Replace spinning loading indicators with softly shimmering interface skeletons.
@@ -199,8 +199,8 @@ Synthesized from design lessons by **Alex Yates**, **Millee.md**, and **The Lazy
   - Apply motion only at genuine **emotional anchors** or **feedback events**: when users click submit, complete payment, or finish loading their first data.
   - Preserve intervals of visual silence so users can fully absorb the text and core functionality.
 
-### 3. The Vibe Coder's Resilience Under "Garbage Code" Criticism (The Lazy Dev - #7708165934099336481)
-- **The reality of enterprise code:** Never be discouraged by claims that vibe coders only generate low-quality AI code that fails enterprise standards. Even the largest technology corporations on the planet, with virtually unlimited budgets, maintain millions of lines of legacy code capable of causing global network outages lasting 27 hours.
+### 3. The AI-Assisted Developer's Resilience Under "Garbage Code" Criticism (The Lazy Dev - #7708165934099336481)
+- **The reality of enterprise code:** Never be discouraged by claims that AI-assisted developers only generate low-quality AI code that fails enterprise standards. Even the largest technology corporations on the planet, with virtually unlimited budgets, maintain millions of lines of legacy code capable of causing global network outages lasting 27 hours.
 - **The ultimate priority:** Focus completely on solving real customer problems, listening to feedback from real users, and shipping features to market every week.
 
 ---
