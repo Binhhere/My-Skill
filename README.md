@@ -35,6 +35,7 @@ The `skills/` directory contains the active personal toolkits that are suitable 
 
 Read the relevant skill and its references before applying the workflow. Adapt the guidance to the actual project and confirm current technical, security, legal or provider-specific claims against official documentation. These workflows do not replace testing, security review, or independent judgment. Figures, examples, and time-sensitive claims quoted or summarized in the original research notes are source-reported, not independent measurements or current legal advice.
 
-## Scope and attribution
+## Attribution
 
-This collection excludes platform-owned system skills, copied third-party skill packs, private Etrefold material, credentials, and unrelated personal/project data. Third-party-derived content retains relevant source credits and license notices where applicable. No general license grant is implied for material without an explicit license.
+The skill documentation credits its underlying research and learning sources where known. Third-party-derived material retains applicable license notices.
+

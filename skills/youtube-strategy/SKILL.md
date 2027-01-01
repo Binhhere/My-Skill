@@ -59,3 +59,8 @@ Invest time before production in the idea, the audience it could serve, the open
 
 Sources: YouTube 9 (local research label; clip not included), especially 07:08–07:40; YouTube 10 (local research label; clip not included); YouTube 1 (local research label; clip not included).
 
+
+## Shorts channel strategy and production experiments
+
+Read [Shorts coaching observations](references/shorts-coaching-notes.md) when diagnosing a stagnant Shorts channel, choosing or scaling a niche, planning a sustainable production cadence, designing original commentary, or evaluating revenue and monetization claims. Use the referenced coaching cases as hypotheses, not platform rules. Compare comparable analytics cohorts, prioritize original or licensed material, and verify current YouTube guidance before acting.
+
